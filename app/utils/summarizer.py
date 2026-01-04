@@ -26,7 +26,7 @@ def generate_summary(
     Returns:
         List[str]: Selected summary sentences (original text).
     """
-
+    print('Getting document summary for document..')
     # Guard condition for short documents
     if len(sentences) <= top_n:
         return sentences

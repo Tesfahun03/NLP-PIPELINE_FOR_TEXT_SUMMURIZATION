@@ -22,7 +22,7 @@ def build_timeline(doc: Doc) -> List[Dict]:
     """
 
     timeline = []
-
+    print("building timeline from document...")
     for sent in doc.sents:
         # Extract DATE entities in this sentence
         date_entities = [ent for ent in sent.ents if ent.label_ == "DATE"]

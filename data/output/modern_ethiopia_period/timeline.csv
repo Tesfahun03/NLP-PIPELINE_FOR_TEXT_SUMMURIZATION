@@ -1,0 +1,41 @@
+document_name,date_raw,date_iso,sentence,entities
+modern_ethiopia_period.pdf,1855,1855-01-01,"**The Making of Modern Ethiopia: From Unification to the End of Empire (18551974)** 
+
+**Introduction: The Dawn of a New Era** 
+
+The history of Modern Ethiopia begins in 1855 with the coronation of **Emperor Tewodros II** , marking the end of the _Zemene Mesafint_ (Era of Princes) and the start of a concerted effort to reunify and modernize the fractured empire.","[{'text': 'the End of Empire', 'label': 'ORG'}, {'text': 'Zemene Mesafint', 'label': 'PERSON'}]"
+modern_ethiopia_period.pdf,1868,1868-01-01,"|Reform Area|Action Taken|Signifcance|
+|---|---|---|
+|**Military**|Created a professional,|Essential for ending the|
+||standing army, replacing|_Zemene Mesafnt_ and|
+||the decentralized feudal|projecting imperial|
+||levies.|power.|
+|**Administration**|Attempted to reform|Sought to create a|
+||the tax system and|centralized bureaucracy|
+||establish a unifed legal|independent of regional|
+||code.|lords.|
+|**Infrastructure**|Encouraged the|Demonstrated a|
+||manufacture of modern|commitment to|
+||weapons, including|technological|
+||cannons, at his capital,|self-reliance and|
+||Maqdala.|modernization.|
+
+Tewodross reign ended tragically with his defeat by a British expeditionary force in 1868, after which he committed suicide at his fortress in **Maqdala** rather than be taken captive.","[{'text': 'Mesafnt', 'label': 'PERSON'}, {'text': 'Tewodross', 'label': 'PERSON'}]"
+modern_ethiopia_period.pdf,1875,1875-01-01,**Military and Diplomatic Successes** Yohannes IVs forces achieved decisive victories against the invading Egyptian army at the **Battle of Gundet (1875),[]
+modern_ethiopia_period.pdf,1876,1876-01-01,"** and the **Battle of Gura (1876)** , securing the northern borders.",[]
+modern_ethiopia_period.pdf,1886,1886-01-01,"**Government and Capital** Menelik II founded the new capital city of **Addis Ababa** (New Flower) in 1886, a permanent center for the rapidly expanding empire.","[{'text': 'Addis Ababa', 'label': 'GPE'}]"
+modern_ethiopia_period.pdf,1889,1889-01-01,"He later faced the Sudanese Mahdists, dying in battle at **Metemma** in 1889.",[]
+modern_ethiopia_period.pdf,"March 1, 1896",1896-03-01,"**The Battle of Adwa and National Independence** Meneliks most famous achievement was the decisive victory over the invading Italian army at the **Battle of Adwa** on March 1, 1896.",[]
+modern_ethiopia_period.pdf,1931,1931-01-01,"- **Constitutional Monarchy** : He promulgated the **1931** and **1955 Constitutions** , which, while maintaining the Emperors ultimate authority, introduced a bicameral parliament and a framework for a modern legal system.",[]
+modern_ethiopia_period.pdf,1935,1935-01-01,"Following the Italian invasion in 1935, Haile Selassie led the resistance before going into exile.","[{'text': 'Haile Selassie', 'label': 'PERSON'}]"
+modern_ethiopia_period.pdf,1936,1936-01-01,"His impassioned plea to the League of Nations in 1936, where he warned the world of the dangers of appeasement, made him a global icon [3].","[{'text': 'the League of Nations', 'label': 'ORG'}]"
+modern_ethiopia_period.pdf,1936,1936-01-01,[3] Haile Selassie I. (1936).,[]
+modern_ethiopia_period.pdf,1941,1941-01-01,"He returned in 1941 to reclaim his throne, symbolizing the triumph of national resistance.",[]
+modern_ethiopia_period.pdf,1955,1955-01-01,"- **Constitutional Monarchy** : He promulgated the **1931** and **1955 Constitutions** , which, while maintaining the Emperors ultimate authority, introduced a bicameral parliament and a framework for a modern legal system.",[]
+modern_ethiopia_period.pdf,1963,1963-01-01,"He hosted the founding of the **Organization of African Unity (OAU)** in Addis Ababa in 1963, and the city became the diplomatic capital of Africa.","[{'text': 'Addis Ababa', 'label': 'GPE'}]"
+modern_ethiopia_period.pdf,1974,1974-01-01,The era culminates with the long reign of **Emperor Haile Selassie I** and the eventual collapse of the ancient Solomonic monarchy in 1974.,"[{'text': 'Haile Selassie', 'label': 'PERSON'}, {'text': 'Solomonic', 'label': 'ORG'}]"
+modern_ethiopia_period.pdf,1974,1974-01-01,"In 1974, a military coup, known as the **Derg** , overthrew the Emperor, ending the 3,000-year-old Solomonic Dynasty and ushering in a new, tumultuous chapter of Ethiopian history.","[{'text': 'Derg', 'label': 'PERSON'}, {'text': 'Solomonic Dynasty', 'label': 'ORG'}]"
+modern_ethiopia_period.pdf,2002,2002-01-01,(2002).,[]
+modern_ethiopia_period.pdf,2002,2002-01-01,"[4] Marcus, H. G. (2002).","[{'text': 'Marcus', 'label': 'GPE'}, {'text': 'H. G.', 'label': 'PERSON'}]"
+modern_ethiopia_period.pdf,2011,2011-01-01,"[2] Jonas, R. (2011).",[]
+modern_ethiopia_period.pdf,the 1880s,2026-01-04,"- **Monuments** : The **Yohannes IV Palace** in Mekelle, built in the 1880s, served as his primary residence and a symbol of his authority in the north.","[{'text': 'Mekelle', 'label': 'GPE'}]"

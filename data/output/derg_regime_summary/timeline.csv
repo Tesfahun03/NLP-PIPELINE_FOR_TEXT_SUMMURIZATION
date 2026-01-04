@@ -1,0 +1,24 @@
+document_name,date_raw,date_iso,sentence,entities
+derg_regime_summary.pdf,1974,1974-01-01,"** 
+
+**Introduction: The End of Empire and the Dawn of Revolution** 
+
+The **Derg** (Amharic for committee or council) was the military junta that ruled Ethiopia from 1974 to 1991.","[{'text': 'Derg', 'label': 'PERSON'}, {'text': 'Ethiopia', 'label': 'GPE'}]"
+derg_regime_summary.pdf,1974,1974-01-01,**I. The 1974 Revolution and the Rise of the Derg**,"[{'text': 'Revolution and the Rise of the Derg*', 'label': 'EVENT'}]"
+derg_regime_summary.pdf,1974,1974-01-01,"The revolution was triggered by a series of crises in 1974, including military mutinies over pay, widespread strikes by workers and teachers, and the revelation of the devastating Wollo famine.","[{'text': 'Wollo', 'label': 'ORG'}]"
+derg_regime_summary.pdf,1975,1975-01-01,"**Land Reform and Nationalization** 
+
+The most popular and far-reaching reform was the **Proclamation No. 31 of 1975** , which nationalized all rural land.",[]
+derg_regime_summary.pdf,1977,1977-01-01,"**The Ogaden War (19771978)** 
+
+In 1977, Somalia, seeking to annex the ethnically Somali Ogaden region, invaded Ethiopia.","[{'text': 'The Ogaden War', 'label': 'EVENT'}, {'text': 'Somalia', 'label': 'GPE'}, {'text': 'Ethiopia', 'label': 'GPE'}]"
+derg_regime_summary.pdf,March 1978,1978-03-01,"The intervention of Cuban troops and Soviet military advisors proved decisive, pushing the Somali forces out of the Ogaden by March 1978.",[]
+derg_regime_summary.pdf,1988,1988-01-01,"[1] Clapham, C. (1988).",[]
+derg_regime_summary.pdf,1989,1989-01-01,"Facing overwhelming military pressure from the EPRDF and the EPLF, the Dergs army began to disintegrate. 
+
+- **1989** : The TPLF-led EPRDF captured key towns in Tigray and Amhara regions.","[{'text': 'EPRDF', 'label': 'ORG'}, {'text': 'Dergs', 'label': 'ORG'}, {'text': 'EPRDF', 'label': 'ORG'}, {'text': 'Tigray', 'label': 'PERSON'}, {'text': 'Amhara', 'label': 'PERSON'}]"
+derg_regime_summary.pdf,1991,1991-01-01,"- **1991** : As rebel forces closed in on Addis Ababa, Colonel Mengistu Haile Mariam fled the country to Zimbabwe on May 21.","[{'text': 'Addis Ababa', 'label': 'GPE'}, {'text': 'Mengistu Haile Mariam', 'label': 'PERSON'}, {'text': 'Zimbabwe', 'label': 'GPE'}]"
+derg_regime_summary.pdf,1991,1991-01-01,"[2] De Waal, A. (1991).",[]
+derg_regime_summary.pdf,1991,1991-01-01,(1991).,[]
+derg_regime_summary.pdf,2002,2002-01-01,(2002).,[]
+derg_regime_summary.pdf,May 21,2026-05-21,"- **1991** : As rebel forces closed in on Addis Ababa, Colonel Mengistu Haile Mariam fled the country to Zimbabwe on May 21.","[{'text': 'Addis Ababa', 'label': 'GPE'}, {'text': 'Mengistu Haile Mariam', 'label': 'PERSON'}, {'text': 'Zimbabwe', 'label': 'GPE'}]"

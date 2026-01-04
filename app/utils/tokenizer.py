@@ -36,6 +36,7 @@ def get_spacy_doc(text: str) -> Doc:
 
     This is the core linguistic processing step of the pipeline.
     """
+    print('Processing text into NLP(spacy) document')
     return nlp(text)
 
 
@@ -48,6 +49,7 @@ def get_sentences(doc: Doc) -> list[str]:
     - Required for timeline context
     - Required for evidence traceability
     """
+    print('segementing document into sentences..')
     return [sent.text.strip() for sent in doc.sents]
 
 

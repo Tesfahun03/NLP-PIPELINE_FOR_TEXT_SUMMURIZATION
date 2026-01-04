@@ -1,0 +1,11 @@
+document_name,date_raw,date_iso,sentence,entities
+early_modern_gondarine_period.pdf,1541,1541-01-01,"The Christian kingdom was only saved by the intervention of a small but wellarmed Portuguese expeditionary force, led by Cristvo da Gama, which arrived in 1541.","[{'text': 'Cristvo da Gama', 'label': 'PERSON'}]"
+early_modern_gondarine_period.pdf,1543,1543-01-01,"The combined Ethiopian and Portuguese forces defeated and killed Gragn in 1543, but the war left the empire severely weakened and politically fragmented, paving the way for a period of internal turmoil.","[{'text': 'Gragn', 'label': 'ORG'}]"
+early_modern_gondarine_period.pdf,1636,1636-01-01,"His most significant act was the establishment of a permanent capital at **Gondar** in 1636, ending the centuries-old tradition of a mobile imperial court.",[]
+early_modern_gondarine_period.pdf,1755,1755-01-01,"** 
+
+The Gondarine stability began to erode following the death of Emperor Iyasu II in 1755.",[]
+early_modern_gondarine_period.pdf,1769,1769-01-01,The period officially ended in 1769 with the assassination of Emperor Iyoas I by the powerful regional warlord **Ras Mikael Sehul** of Tigray.,"[{'text': 'Iyoas', 'label': 'PERSON'}, {'text': 'Ras Mikael Sehul', 'label': 'PERSON'}, {'text': 'Tigray', 'label': 'PERSON'}]"
+early_modern_gondarine_period.pdf,1972,1972-01-01,(1972).,[]
+early_modern_gondarine_period.pdf,1990,1990-01-01,"[3] Pankhurst, R. (1990).",[]
+early_modern_gondarine_period.pdf,2002,2002-01-01,(2002).,[]

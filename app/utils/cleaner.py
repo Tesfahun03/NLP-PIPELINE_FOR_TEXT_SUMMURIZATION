@@ -19,7 +19,7 @@ def clean_markdown_text(text: str) -> str:
     Returns:
         str: Cleaned plain text suitable for NLP processing.
     """
-
+    print('cleaning markdown text for extra spaces and unwanted characters..')
     # 1. Remove Markdown headers (##, ###, etc.)
     text = re.sub(r"#+\s*", "", text)
 

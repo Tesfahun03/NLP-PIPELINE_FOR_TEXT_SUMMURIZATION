@@ -28,7 +28,7 @@ def extract_named_entities(doc: Doc) -> List[Dict]:
     }
 
     entities = []
-
+    print('extracting Named Entitites...')
     for ent in doc.ents:
         if ent.label_ in allowed_labels:
             entities.append({
