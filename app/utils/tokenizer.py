@@ -8,9 +8,19 @@ using spaCy. This module centralizes all spaCy-related logic.
 import spacy
 from spacy.tokens import Doc
 
-# Load spaCy model once (cost-aware and production-safe)
-nlp = spacy.load("en_core_web_sm")
 
+def load_spacy_model():
+    try:
+        return spacy.load("en_core_web_sm")
+    except OSError as e:
+        raise RuntimeError(
+            "spaCy model 'en_core_web_sm' not found. "
+            "Run: python -m spacy download en_core_web_sm"
+        ) from e
+
+
+# Load spaCy model once (cost-aware and production-safe)
+nlp = load_spacy_model()
 # Increase max length for historical documents
 nlp.max_length = 2_000_000
 
