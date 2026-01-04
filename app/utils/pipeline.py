@@ -1,111 +1,88 @@
-"""
-pipeline.py
-
-Orchestrates the full NLP pipeline:
-PDF -> Markdown -> Clean -> NLP -> NER -> Timeline -> Summary
-
-This module produces the final structured analytical outputs
-required by the practical exam.
-"""
-
 from pathlib import Path
-from typing import Dict
-import os
-from pdf_processor import document_to_markdown
-from cleaner import clean_markdown_text
+from datetime import datetime
+import logging
+
 from tokenizer import get_spacy_doc, get_sentences
+from pdf_processor import document_to_markdown
 from ner_engine import extract_named_entities
-from timeline import build_timeline
 from summarizer import generate_summary
-import pandas as pd
+from cleaner import clean_markdown_text
+from timeline import build_timeline
+from pipeline import export_to_csv
+
+logger = logging.getLogger(__name__)
 
 
-def export_to_csv(
-    pdf_path: str,
-    summary_text: str,
-    entities: list,
-    timeline: list,
-    sentences: list,
-    output_dir: str
-):
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
+def process_document(pdf_path: str, output_dir: str) -> dict:
+    start = datetime.utcnow()
+    pdf_path = Path(pdf_path)
 
-    doc_name = Path(pdf_path).name
+    if not pdf_path.exists():
+        return {
+            "document": pdf_path.name,
+            "status": "failed",
+            "error": "PDF file not found"
+        }
 
-    # -------- Document summary CSV --------
-    summary_df = pd.DataFrame([{
-        "document_name": doc_name,
-        "sentence_count": len(sentences),
-        "summary": summary_text
-    }])
+    try:
+        markdown = document_to_markdown(str(pdf_path))
+    except Exception as e:
+        return {
+            "document": pdf_path.name,
+            "status": "failed",
+            "error": f"PDF to Markdown conversion failed: {str(e)}"
+        }
 
-    summary_df.to_csv(output_dir /
-                      "document_summary.csv", index=False)
+    try:
+        cleaned = clean_markdown_text(markdown)
+        doc = get_spacy_doc(cleaned)
+        sentences = get_sentences(doc)
+    except Exception as e:
+        return {
+            "document": pdf_path.name,
+            "status": "failed",
+            "error": f"NLP preprocessing failed: {str(e)}"
+        }
 
-    # -------- Entities CSV --------
-    if entities:
-        entities_df = pd.DataFrame(entities)
-        entities_df.insert(0, "document_name", doc_name)
-        entities_df.to_csv(output_dir / "entities.csv", index=False)
+    try:
+        entities = extract_named_entities(doc)
+    except Exception as e:
+        entities = []
+        logger.warning(f"NER failed for {pdf_path.name}: {e}")
 
-    # -------- Timeline CSV --------
-    if timeline:
-        timeline_df = pd.DataFrame(timeline)
-        timeline_df.insert(0, "document_name", doc_name)
-        timeline_df.to_csv(output_dir / "timeline.csv", index=False)
+    try:
+        timeline = build_timeline(doc)
+    except Exception as e:
+        timeline = []
+        logger.warning(f"Timeline extraction failed for {pdf_path.name}: {e}")
 
+    try:
+        summary = generate_summary(sentences, top_n=5)
+    except Exception as e:
+        return {
+            "document": pdf_path.name,
+            "status": "failed",
+            "error": f"Summarization failed: {str(e)}"
+        }
 
-def process_document(pdf_path: str, output: str) -> Dict:
-    """
-    Runs the complete NLP pipeline on a single PDF document.
+    try:
+        export_to_csv(
+            pdf_path=str(pdf_path),
+            summary_text=summary,
+            entities=entities,
+            timeline=timeline,
+            sentences=sentences,
+            output_dir=output_dir
+        )
+    except Exception as e:
+        return {
+            "document": pdf_path.name,
+            "status": "failed",
+            "error": f"CSV export failed: {str(e)}"
+        }
 
-    Args:
-        pdf_path (str): Path to the PDF file
-        output (str): Directory to store  output of processed documents
-
-    Returns:
-        CSV: Structured analysis results
-    """
-
-    # ---------- Step 1: PDF -> Markdown ----------
-    markdown_text = document_to_markdown(pdf_path)
-
-    # ---------- Step 2: Text Cleaning ----------
-    cleaned_text = clean_markdown_text(markdown_text)
-
-    # ---------- Step 3: NLP Processing ----------
-    doc = get_spacy_doc(cleaned_text)
-
-    # ---------- Step 4: Sentence Segmentation ----------
-    sentences = get_sentences(doc)
-
-    # ---------- Step 5: Named Entity Recognition ----------
-    entities = extract_named_entities(doc)
-
-    # ---------- Step 6: Timeline Construction ----------
-    timeline = build_timeline(doc)
-
-    # ---------- Step 7: Extractive Summarization ----------
-    summary_text = generate_summary(sentences, top_n=5)
-
-    export_to_csv(
-        pdf_path=pdf_path,
-        summary_text=summary_text,
-        entities=entities,
-        timeline=timeline,
-        sentences=sentences,
-        output_dir=output
-    )
-    return {"status": "csv exported", "document": Path(pdf_path).name}
-
-
-current = os.getcwd()
-pdf = '../../data/raw_data/ancient_classical_period.pdf'
-output = '../../data/output/'
-
-out_dir = os.path.join(current, output)
-pp = os.path.join(current, pdf)
-
-result = process_document(pp, out_dir)
-print(result)
+    return {
+        "document": pdf_path.name,
+        "status": "processed",
+        "duration_seconds": (datetime.utcnow() - start).total_seconds()
+    }
