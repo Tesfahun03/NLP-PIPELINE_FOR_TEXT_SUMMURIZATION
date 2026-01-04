@@ -1,47 +1,56 @@
 """
+tokenizer.py
 
-Handles sentence segmentation, tokenization, and lemmatization.
-
-This module transforms cleaned text into structured linguistic units
-required for summarization, named entity recognition, and timeline
-construction.
+Handles tokenization, sentence segmentation, and linguistic normalization
+using spaCy. This module centralizes all spaCy-related logic.
 """
 
 import spacy
-from typing import List, Dict
+from spacy.tokens import Doc
 
-# Load spaCy model once (efficient for API usage later)
+# Load spaCy model once (cost-aware and production-safe)
 nlp = spacy.load("en_core_web_sm")
 
+# Increase max length for historical documents
+nlp.max_length = 2_000_000
 
-def tokenize_text(text: str) -> Dict[str, List]:
+
+def get_spacy_doc(text: str) -> Doc:
     """
-    Tokenizes text into sentences and tokens with lemmas.
+    Processes raw text into a spaCy Doc object.
 
-    Args:
-        text (str): Cleaned input text.
+    Why this step exists:
+    - Enables tokenization
+    - Enables sentence segmentation
+    - Enables NER and POS tagging
 
-    Returns:
-        Dict[str, List]: Dictionary containing sentences and token data.
+    This is the core linguistic processing step of the pipeline.
     """
+    return nlp(text)
 
-    doc = nlp(text)
 
-    # Sentence segmentation
-    sentences = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
+def get_sentences(doc: Doc) -> list[str]:
+    """
+    Extracts sentence-level segments from a spaCy Doc.
 
-    # Tokenization and lemmatization
-    tokens = [
-        {
-            "text": token.text,
-            "lemma": token.lemma_,
-            "is_alpha": token.is_alpha
-        }
+    Why sentence segmentation matters:
+    - Required for extractive summarization
+    - Required for timeline context
+    - Required for evidence traceability
+    """
+    return [sent.text.strip() for sent in doc.sents]
+
+
+def get_lemmas(doc: Doc) -> list[str]:
+    """
+    Performs normalization via lemmatization.
+
+    Why lemmatization:
+    - Reduces inflectional variance
+    - Improves keyword extraction consistency
+    """
+    return [
+        token.lemma_.lower()
         for token in doc
-        if not token.is_space
+        if not token.is_stop and not token.is_punct
     ]
-
-    return {
-        "sentences": sentences,
-        "tokens": tokens
-    }
