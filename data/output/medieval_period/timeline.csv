@@ -1,0 +1,7 @@
+document_name,date_raw,date_iso,sentence,entities
+medieval_period.pdf,1270,1270-01-01,"The Solomonic Dynasty (12701974)** 
+
+The Zagwe Dynasty was overthrown in 1270 by **Yekuno Amlak** , a noble from Shewa who claimed direct descent from the last Aksumite kings and, by extension, from the biblical union of King Solomon and the Queen of Sheba.","[{'text': 'The Solomonic Dynasty', 'label': 'ORG'}, {'text': 'The Zagwe Dynasty', 'label': 'ORG'}, {'text': 'Yekuno Amlak', 'label': 'PERSON'}, {'text': 'Shewa', 'label': 'PERSON'}, {'text': 'Solomon', 'label': 'PERSON'}]"
+medieval_period.pdf,1972,1972-01-01,(1972).,[]
+medieval_period.pdf,2002,2002-01-01,"[3] Marcus, H. G. (2002).","[{'text': 'H. G.', 'label': 'PERSON'}]"
+medieval_period.pdf,2012,2012-01-01,"[4] Phillipson, D. W. (2012).","[{'text': 'Phillipson', 'label': 'PERSON'}, {'text': 'D. W.', 'label': 'PERSON'}]"

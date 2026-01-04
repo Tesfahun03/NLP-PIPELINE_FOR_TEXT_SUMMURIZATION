@@ -1,0 +1,22 @@
+document_name,date_raw,date_iso,sentence,entities
+ancient_classical_period.pdf,1937,1937-01-01,"|Monument|Description|Signifcance|
+|---|---|---|
+|**The Great Stele**|The largest monolithic|Demonstrates the|
+||obelisk ever quarried,|immense engineering|
+||standing 33 meters tall|capabilities and|
+||(though it collapsed|ambition of the|
+||during construction).|Aksumite state.|
+|**The Ezana Stele**|The largest standing|Features carved false|
+||stele (24 meters), now a|doors and windows,|
+||UNESCO World|mimicking the|
+||Heritage site.|architecture of|
+|||Aksumite palaces and|
+|||tombs.|
+|**The Rome Stele**|A 24-meter stele taken|A powerful symbol of|
+||to Rome by Italian|Ethiopian national|
+||forces in 1937 and|identity and historical|
+||returned in 2005.|continuity.|
+|**Dungur","[{'text': 'windows,|', 'label': 'ORG'}, {'text': 'Rome', 'label': 'GPE'}, {'text': '||to Rome', 'label': 'PERSON'}]"
+ancient_classical_period.pdf,1972,1972-01-01,(1972).,[]
+ancient_classical_period.pdf,1991,1991-01-01,"[1] Munro-Hay, S. C. (1991).",[]
+ancient_classical_period.pdf,2012,2012-01-01,"[2] Phillipson, D. W. (2012).","[{'text': 'D. W.', 'label': 'PERSON'}]"

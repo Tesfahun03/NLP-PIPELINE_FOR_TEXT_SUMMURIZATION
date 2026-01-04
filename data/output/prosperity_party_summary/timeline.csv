@@ -1,0 +1,45 @@
+document_name,date_raw,date_iso,sentence,entities
+prosperity_party_summary.pdf,2018,2018-01-01,"**The Contemporary State: The Prosperity Party Period (2019Present)** 
+
+**Introduction: A New Era of Reform and Conflict** 
+
+The **Prosperity Party (PP)** period, beginning with the election of **Dr. Abiy Ahmed** as Prime Minister in 2018 and the partys formal establishment in 2019, marks the most recent and arguably most volatile chapter in modern Ethiopian history.","[{'text': 'The Contemporary State: The Prosperity Party Period', 'label': 'ORG'}, {'text': 'Abiy Ahmed', 'label': 'PERSON'}]"
+prosperity_party_summary.pdf,April 2018,2018-04-01,"**I. The Transition and the Birth of the Prosperity Party** 
+
+Abiy Ahmeds rise to power in April 2018 was a direct consequence of the widespread Oromo and Amhara protests against the EPRDFs TPLF-dominated leadership.","[{'text': 'I. The Transition', 'label': 'ORG'}, {'text': 'the Prosperity Party', 'label': 'ORG'}, {'text': 'Oromo', 'label': 'ORG'}, {'text': 'Amhara', 'label': 'PERSON'}]"
+prosperity_party_summary.pdf,July 2018,2018-07-01,"- **Peace with Eritrea** : Abiy ended the No War, No Peace stalemate with Eritrea, signing a peace agreement with President Isaias Afwerki in July 2018.","[{'text': 'Eritrea', 'label': 'GPE'}, {'text': 'the No War', 'label': 'EVENT'}, {'text': 'Eritrea', 'label': 'GPE'}, {'text': 'Isaias Afwerki', 'label': 'PERSON'}]"
+prosperity_party_summary.pdf,2019,2019-01-01,"**The Contemporary State: The Prosperity Party Period (2019Present)** 
+
+**Introduction: A New Era of Reform and Conflict** 
+
+The **Prosperity Party (PP)** period, beginning with the election of **Dr. Abiy Ahmed** as Prime Minister in 2018 and the partys formal establishment in 2019, marks the most recent and arguably most volatile chapter in modern Ethiopian history.","[{'text': 'The Contemporary State: The Prosperity Party Period', 'label': 'ORG'}, {'text': 'Abiy Ahmed', 'label': 'PERSON'}]"
+prosperity_party_summary.pdf,2019,2019-01-01,This act earned him the **2019 Nobel Peace Prize**,[]
+prosperity_party_summary.pdf,2019,2019-01-01,**Formation of the Prosperity Party (2019),"[{'text': 'the Prosperity Party', 'label': 'ORG'}]"
+prosperity_party_summary.pdf,2019,2019-01-01,(2019).,[]
+prosperity_party_summary.pdf,2019,2019-01-01,The Nobel Peace Prize 2019.,[]
+prosperity_party_summary.pdf,2019,2019-01-01,(2019).,[]
+prosperity_party_summary.pdf,November 2019,2019-11-01,"** 
+
+In November 2019, Abiy dissolved the EPRDF and merged three of its four regional parties (OPDO, ANDM, SEPDM) and five affiliate parties into the new, unified **Prosperity Party (PP)** .","[{'text': 'EPRDF', 'label': 'ORG'}, {'text': 'ANDM', 'label': 'ORG'}, {'text': 'SEPDM', 'label': 'ORG'}]"
+prosperity_party_summary.pdf,September 2020,2020-09-01,"1. **Constitutional Dispute** : Tigray held regional elections in September 2020, which the federal government deemed illegal and unconstitutional, as the national elections had been postponed due to the COVID-19 pandemic.","[{'text': 'COVID-19', 'label': 'ORG'}]"
+prosperity_party_summary.pdf,November 2020,2020-11-01,"The Tigray War (20202022)** 
+
+The political friction between the federal government (PP) and the TPLF-led regional government of Tigray escalated into a full-scale armed conflict in November 2020.","[{'text': 'PP', 'label': 'ORG'}, {'text': 'Tigray', 'label': 'PERSON'}]"
+prosperity_party_summary.pdf,2021,2021-01-01,"**The 2021 General Election** 
+
+The first general election under the Prosperity Party was held in June 2021.","[{'text': 'the Prosperity Party', 'label': 'ORG'}]"
+prosperity_party_summary.pdf,June 2021,2021-06-01,"**The 2021 General Election** 
+
+The first general election under the Prosperity Party was held in June 2021.","[{'text': 'the Prosperity Party', 'label': 'ORG'}]"
+prosperity_party_summary.pdf,2022,2022-01-01,"**The Pretoria Peace Agreement (2022)** 
+
+**Pretoria Peace**",[]
+prosperity_party_summary.pdf,2022,2022-01-01,[2] Human Rights Watch. - (2022).,[]
+prosperity_party_summary.pdf,2022,2022-01-01,Ethiopia: Events of 2022.,"[{'text': 'Ethiopia', 'label': 'GPE'}]"
+prosperity_party_summary.pdf,2022,2022-01-01,Retrieved from https://www.hrw.org/world - report/2023/country chapters/ethiopia [3] The Conversation. (2022).,"[{'text': 'https://www.hrw.org/world - report/2023', 'label': 'ORG'}, {'text': 'ethiopia', 'label': 'GPE'}]"
+prosperity_party_summary.pdf,November 2022,2022-11-01,The war officially ended in November 2022 with the signing of the **Agreement** between the federal government and the TPLF.,[]
+prosperity_party_summary.pdf,two-year,2026-02-01,"**Historical Incidents and Humanitarian Crisis** 
+
+The two-year war was marked by extreme brutality and a devastating humanitarian crisis: 
+
+- **Siege and Blockade** :",[]

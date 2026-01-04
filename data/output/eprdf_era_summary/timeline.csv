@@ -1,0 +1,26 @@
+document_name,date_raw,date_iso,sentence,entities
+eprdf_era_summary.pdf,May 1991,1991-05-01,"** era began in May 1991 when the coalition of rebel forces, led by the Tigray Peoples Liberation Front (TPLF), successfully overthrew the military dictatorship of the Derg.","[{'text': 'the Tigray Peoples Liberation Front', 'label': 'ORG'}, {'text': 'Derg', 'label': 'PERSON'}]"
+eprdf_era_summary.pdf,1993,1993-01-01,"A referendum was held in 1993, in which the Eritrean people voted overwhelmingly for independence, formally ending the decades-long conflict.",[]
+eprdf_era_summary.pdf,1995,1995-01-01,**The 1995 Constitution and Ethnic Federalism**,[]
+eprdf_era_summary.pdf,1995,1995-01-01,"The cornerstone of the EPRDFs political project was the **1995 Constitution** , which fundamentally redefined the Ethiopian state.",[]
+eprdf_era_summary.pdf,May 1998,1998-05-01,The war began in May 1998 over a seemingly minor border dispute concerning the small town of **Badme** .,[]
+eprdf_era_summary.pdf,June 2000,2000-06-01,- **The Algiers Agreement** : The war officially ended in June 2000 with the signing of the Algiers Agreement.,"[{'text': 'the Algiers Agreement', 'label': 'EVENT'}]"
+eprdf_era_summary.pdf,2002,2002-01-01,(2002).,[]
+eprdf_era_summary.pdf,2003,2003-01-01,"[4] Abbink, J. (2003).","[{'text': 'J.', 'label': 'PERSON'}]"
+eprdf_era_summary.pdf,2005,2005-01-01,"- **Suppression of Dissent** : The government used security laws and tight control over media and civil society to suppress political opposition, particularly after the controversial 2005 general election, which saw significant post-election violence and arrests.",[]
+eprdf_era_summary.pdf,2006,2006-01-01,"**References** 
+
+[1] Assefa, G. (2006).",[]
+eprdf_era_summary.pdf,2015,2015-01-01,"**V. The Crisis of the EPRDF and the Transition (2015** 
+
+**2018)**","[{'text': 'EPRDF', 'label': 'ORG'}]"
+eprdf_era_summary.pdf,2015,2015-01-01,"**The Oromo and Amhara Protests** 
+
+Beginning in 2015, massive, sustained protests erupted, primarily in the Oromia and Amhara regions.","[{'text': 'Oromo', 'label': 'ORG'}, {'text': 'Oromia', 'label': 'GPE'}, {'text': 'Amhara', 'label': 'PERSON'}]"
+eprdf_era_summary.pdf,2017,2017-01-01,"[2] Clapham, C. (2017).",[]
+eprdf_era_summary.pdf,2018,2018-01-01,"**V. The Crisis of the EPRDF and the Transition (2015** 
+
+**2018)**","[{'text': 'EPRDF', 'label': 'ORG'}]"
+eprdf_era_summary.pdf,2018,2018-01-01,"**The Rise of Abiy Ahmed** 
+
+In a surprise move in 2018, **Dr. Abiy Ahmed** , a former intelligence officer and leader of the OPDO, was elected as the chairman of the EPRDF and subsequently became the Prime Minister of Ethiopia.","[{'text': 'Abiy Ahmed', 'label': 'PERSON'}, {'text': 'OPDO', 'label': 'ORG'}, {'text': 'EPRDF', 'label': 'ORG'}, {'text': 'Ethiopia', 'label': 'GPE'}]"

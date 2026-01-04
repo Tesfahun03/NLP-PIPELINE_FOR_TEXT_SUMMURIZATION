@@ -1,0 +1,29 @@
+document_name,date_raw,date_iso,sentence,entities
+ethiopia_history_research_modern.pdf,1855,1855-01-01,"** 
+
+**Modern Ethiopia (1855** 
+
+**Unification and Modernization (18551889)** 
+
+- **Emperor Tewodros II (18551868)** : 
+
+ - **Overview** : Ended the Era of Princes, reunified Ethiopia, and initiated modernization.","[{'text': 'Ethiopia', 'label': 'GPE'}, {'text': 'Tewodros II', 'label': 'PERSON'}, {'text': 'the Era of Princes', 'label': 'ORG'}, {'text': 'Ethiopia', 'label': 'GPE'}]"
+ethiopia_history_research_modern.pdf,1896,1896-01-01,"**Expansion and Independence (18891930)** 
+
+- **Emperor Menelik II (18891913)** : 
+
+ - **Overview** : Defeated Italy at the Battle of Adwa (1896), expanded borders, and founded Addis Ababa. 
+
+ - ** Monuments** : Menelik II Palace (Addis Ababa), St. Georges Cathedral, Entoto Maryam Church.","[{'text': 'Menelik II', 'label': 'PERSON'}, {'text': 'Defeated Italy', 'label': 'PERSON'}, {'text': 'Addis Ababa', 'label': 'GPE'}, {'text': 'Menelik II Palace', 'label': 'EVENT'}, {'text': 'Addis Ababa', 'label': 'GPE'}, {'text': 'St. Georges Cathedral', 'label': 'ORG'}, {'text': 'Entoto Maryam Church', 'label': 'ORG'}]"
+ethiopia_history_research_modern.pdf,1931,1931-01-01,"- ** Government** : 
+
+ - **Constitutions** : 1931 and 1955 Constitutions (first written laws).",[]
+ethiopia_history_research_modern.pdf,1955,1955-01-01,"- ** Government** : 
+
+ - **Constitutions** : 1931 and 1955 Constitutions (first written laws).",[]
+ethiopia_history_research_modern.pdf,1974,1974-01-01,**Research Findings: 1974),[]
+ethiopia_history_research_modern.pdf,1974,1974-01-01,"Abolished the gult system, created a modern bureaucracy and military. 
+
+ - **Internationalism** : Founded the OAU, joined the League of Nations and UN. 
+
+- **End of Monarchy** : Overthrown in 1974 by the Derg (military junta).","[{'text': 'OAU', 'label': 'ORG'}, {'text': 'the League of Nations', 'label': 'ORG'}, {'text': 'UN', 'label': 'ORG'}, {'text': 'Derg', 'label': 'PERSON'}]"

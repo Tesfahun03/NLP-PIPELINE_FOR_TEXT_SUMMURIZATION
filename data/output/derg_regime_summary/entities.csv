@@ -1,0 +1,116 @@
+document_name,text,label,start_char,end_char
+derg_regime_summary.pdf,Derg,PERSON,37,41
+derg_regime_summary.pdf,the Ethiopian Revolution,EVENT,46,70
+derg_regime_summary.pdf,1974 1991,DATE,72,81
+derg_regime_summary.pdf,Derg,PERSON,158,162
+derg_regime_summary.pdf,Ethiopia,GPE,234,242
+derg_regime_summary.pdf,1974,DATE,248,252
+derg_regime_summary.pdf,the Ethiopian Revolution,EVENT,303,327
+derg_regime_summary.pdf,Haile Selassie I.,PERSON,407,424
+derg_regime_summary.pdf,Derg,PERSON,429,433
+derg_regime_summary.pdf,PMAC,ORG,497,501
+derg_regime_summary.pdf,Ethiopia,GPE,580,588
+derg_regime_summary.pdf,seventeen-year,DATE,642,656
+derg_regime_summary.pdf,1974,DATE,864,868
+derg_regime_summary.pdf,Revolution and the Rise of the Derg*,EVENT,869,905
+derg_regime_summary.pdf,1974,DATE,963,967
+derg_regime_summary.pdf,Wollo,ORG,1089,1094
+derg_regime_summary.pdf,Derg,PERSON,1289,1293
+derg_regime_summary.pdf,"the Coordinating Committee of the Armed Forces, Police",ORG,1318,1372
+derg_regime_summary.pdf,Territorial Army,ORG,1378,1394
+derg_regime_summary.pdf,Revolutionary Actions**<br>**(1974)**|**Signifcance**|,PERSON,1594,1648
+derg_regime_summary.pdf,Haile Selassie,PERSON,1676,1690
+derg_regime_summary.pdf,"3,000-year-old",DATE,1723,1737
+derg_regime_summary.pdf,Solomonic Dynasty,ORG,1738,1755
+derg_regime_summary.pdf,1975)|Formally,DATE,1823,1837
+derg_regime_summary.pdf,Ethiopia,GPE,1850,1858
+derg_regime_summary.pdf,Ethiopia,GPE,1962,1970
+derg_regime_summary.pdf,Marxist-Leninist,ORG,1976,1992
+derg_regime_summary.pdf,Derg,PERSON,2070,2074
+derg_regime_summary.pdf,The Red Terror,ORG,2227,2241
+derg_regime_summary.pdf,Dergs,ORG,2304,2309
+derg_regime_summary.pdf,19771978,DATE,2339,2347
+derg_regime_summary.pdf,Derg,PERSON,2502,2506
+derg_regime_summary.pdf,Ethiopian Peoples Revolutionary Party,ORG,2589,2626
+derg_regime_summary.pdf,AllEthiopia Socialist Movement,ORG,2660,2690
+derg_regime_summary.pdf,Derg,PERSON,2800,2804
+derg_regime_summary.pdf,the White Terror,ORG,2838,2854
+derg_regime_summary.pdf,Mengistu Haile Mariam,PERSON,2860,2881
+derg_regime_summary.pdf,the Campaign of Terror,ORG,2886,2908
+derg_regime_summary.pdf,the Red Terror,ORG,2930,2944
+derg_regime_summary.pdf,Mengistu Haile Mariam,PERSON,2979,3000
+derg_regime_summary.pdf,Derg,PERSON,3049,3053
+derg_regime_summary.pdf,Teferi Banti,PERSON,3102,3114
+derg_regime_summary.pdf,Mengistus,PERSON,3116,3125
+derg_regime_summary.pdf,EPRP,ORG,3219,3223
+derg_regime_summary.pdf,The Red Terror,ORG,3269,3283
+derg_regime_summary.pdf,Ethiopia,GPE,3363,3371
+derg_regime_summary.pdf,the late 1970s,DATE,3379,3393
+derg_regime_summary.pdf,Mengistu,PERSON,3643,3651
+derg_regime_summary.pdf,Addis Ababa,GPE,3742,3753
+derg_regime_summary.pdf,Transformation and Economic Policy,ORG,3829,3863
+derg_regime_summary.pdf,Dergs,ORG,3872,3877
+derg_regime_summary.pdf,1975,DATE,4160,4164
+derg_regime_summary.pdf,Peasant,ORG,4397,4404
+derg_regime_summary.pdf,19841985,DATE,5050,5058
+derg_regime_summary.pdf,Dergs,ORG,5074,5079
+derg_regime_summary.pdf,19841985,DATE,5189,5197
+derg_regime_summary.pdf,Dergs,ORG,5626,5631
+derg_regime_summary.pdf,The Ogaden War,EVENT,5763,5777
+derg_regime_summary.pdf,19771978,DATE,5779,5787
+derg_regime_summary.pdf,1977,DATE,5796,5800
+derg_regime_summary.pdf,Somalia,GPE,5802,5809
+derg_regime_summary.pdf,Ethiopia,GPE,5873,5881
+derg_regime_summary.pdf,Derg,PERSON,5887,5891
+derg_regime_summary.pdf,the United States,GPE,5916,5933
+derg_regime_summary.pdf,the Soviet Union,GPE,5966,5982
+derg_regime_summary.pdf,Cuba,GPE,6005,6009
+derg_regime_summary.pdf,March 1978,DATE,6166,6176
+derg_regime_summary.pdf,Addis Ababa,GPE,6208,6219
+derg_regime_summary.pdf,CubanEthiopian,ORG,6273,6287
+derg_regime_summary.pdf,The Ethiopian Civil War*,ORG,6302,6326
+derg_regime_summary.pdf,Derg,PERSON,6334,6338
+derg_regime_summary.pdf,"Eritrea.|
+|**Tigray Peoples",ORG,6595,6622
+derg_regime_summary.pdf,Derg,PERSON,6677,6681
+derg_regime_summary.pdf,Oromo,ORG,6798,6803
+derg_regime_summary.pdf,TPLF,ORG,6821,6825
+derg_regime_summary.pdf,Ethiopian Peoples Revolutionary Democratic Front,ORG,6918,6966
+derg_regime_summary.pdf,EPRDF,ORG,6968,6973
+derg_regime_summary.pdf,Dergs,ORG,7056,7061
+derg_regime_summary.pdf,the Cold War,EVENT,7208,7220
+derg_regime_summary.pdf,EPRDF,ORG,7331,7336
+derg_regime_summary.pdf,Dergs,ORG,7355,7360
+derg_regime_summary.pdf,1989,DATE,7395,7399
+derg_regime_summary.pdf,EPRDF,ORG,7417,7422
+derg_regime_summary.pdf,Tigray,PERSON,7445,7451
+derg_regime_summary.pdf,Amhara,PERSON,7456,7462
+derg_regime_summary.pdf,1991,DATE,7478,7482
+derg_regime_summary.pdf,Addis Ababa,GPE,7516,7527
+derg_regime_summary.pdf,Mengistu Haile Mariam,PERSON,7537,7558
+derg_regime_summary.pdf,Zimbabwe,GPE,7579,7587
+derg_regime_summary.pdf,May 21,DATE,7591,7597
+derg_regime_summary.pdf,EPRDF,ORG,7603,7608
+derg_regime_summary.pdf,the capital a week later,DATE,7624,7648
+derg_regime_summary.pdf,Dergs,ORG,7672,7677
+derg_regime_summary.pdf,Derg,PERSON,7725,7729
+derg_regime_summary.pdf,the Red Terror,ORG,7839,7853
+derg_regime_summary.pdf,Eritrea,GPE,8143,8150
+derg_regime_summary.pdf,Dergs,PERSON,8218,8223
+derg_regime_summary.pdf,1988,DATE,8436,8440
+derg_regime_summary.pdf,Ethiopia,GPE,8490,8498
+derg_regime_summary.pdf,Cambridge University Press,ORG,8500,8526
+derg_regime_summary.pdf,1991,DATE,8545,8549
+derg_regime_summary.pdf,Thirty Years of War,DATE,8563,8582
+derg_regime_summary.pdf,Famine,GPE,8587,8593
+derg_regime_summary.pdf,Ethiopia,GPE,8597,8605
+derg_regime_summary.pdf,2002,DATE,8645,8649
+derg_regime_summary.pdf,Ethiopia,GPE,8672,8680
+derg_regime_summary.pdf,1855-1991,DATE,8682,8691
+derg_regime_summary.pdf,Ohio University Press,ORG,8693,8714
+derg_regime_summary.pdf,1991,DATE,8741,8745
+derg_regime_summary.pdf,Ethiopia,GPE,8748,8756
+derg_regime_summary.pdf,Derg,PERSON,8794,8798
+derg_regime_summary.pdf,https://en.wikipedia.org/wiki/Derg,GPE,8815,8849
+derg_regime_summary.pdf,Ogaden War,EVENT,8865,8875
+derg_regime_summary.pdf,https://en.wikipedia.org/wiki/Ogaden_War,GPE,8892,8932

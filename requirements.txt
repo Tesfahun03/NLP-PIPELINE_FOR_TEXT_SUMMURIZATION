@@ -1,0 +1,12 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+python-multipart
+pandas>=2.0.0
+numpy>=1.24.0
+pymupdf>=1.22.0             # PDF handling (fitz)
+markdown
+spacy>=3.5.0
+scikit-learn>=1.2.0
+networkx>=3.0
+dateparser>=1.1.0
+matplotlib>=3.7.0
