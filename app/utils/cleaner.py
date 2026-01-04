@@ -1,6 +1,4 @@
 """
-cleaner.py
-
 Performs text cleaning and normalization on Markdown-extracted documents.
 
 This step removes artifacts introduced during PDF-to-Markdown conversion
